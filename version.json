@@ -1,7 +1,7 @@
 {
-    "sha256":  "f1bd5022a58bc44fa2e766a92b9287024d428235e3d20807734ed484300ae204",
+    "sha256":  "c3b9b612df2070a5ed140b4f8277f0c7b70ccb2a32b01140c91fc1ccf4addea4",
     "apk":  "IFB-App.apk",
-    "versionCode":  3,
-    "versionName":  "1.2",
-    "notes":  "First release: progress steps, measured wash times, in-app updates"
+    "versionCode":  4,
+    "versionName":  "1.3",
+    "notes":  "Settings: check for updates, installed version"
 }
